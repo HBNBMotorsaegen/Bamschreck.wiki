@@ -16,12 +16,3 @@ Der Keil befindet sich in einer Testphase und wir können keine Garantien für e
 - Schweißgerät (am besten WIG)
 - Handwerkzeug
 
-# Benötigte Materialien:
-- PETG Filament
-- SFU1605 Kugelumlaufspindel 250mm mit BK10 Lagerblock ![grafik](https://user-images.githubusercontent.com/100271549/160630703-a9767f61-e2f5-4ab4-bb13-3cba8e1f06c5.png)
-- 10x M4 40mm Schrauben mit Mutter
-- 4x M6 40mm mit Mutter
-- Edelstahlblech (wir haben 2mm verwendet)
-- Nuss 1/2 Zoll 10mm (für die Aufnahme an der Spindel)
-- eventuell Acrylglas für Seitenteile (können auch 3D gedruckt werden)
-
